@@ -1,1 +1,94 @@
-# dayi-file-manager-releases
+<p align="center"><img src="docs/logo.png" alt="Dayi File Manager" width="160"></p>
+
+<h1 align="center">Dayi File Manager</h1>
+
+<p align="center">
+  <a href="https://github.com/ozdek/dayi-file-manager-releases/releases/latest/download/dayi-file-manager.apk"><b>⬇ APK indir / Download APK</b></a>
+  · <a href="https://github.com/ozdek/dayi-file-manager-releases/releases/latest">Sürüm notları / Release notes</a>
+  · <a href="https://t.me/firetvturk">Telegram</a>
+</p>
+
+**Android TV ve Amazon Fire TV için kablosuz, iki yönlü dosya yöneticisi.** Telefona uygulama kurmanız gerekmez: TV'deki QR kodu okutun, dosyalar tarayıcıdan akar.
+
+**Wireless, two-way file manager for Android TV and Amazon Fire TV.** No app on your phone: scan the QR code on the TV and manage files in the browser.
+
+---
+
+## Türkçe
+
+### Nasıl kullanılır
+1. TV'de **Dayi File Manager**'ı açın, ekranda QR kod ve 6 haneli **PIN** görünür.
+2. Telefonunuzun kamerasıyla QR kodu okutun (telefon ve TV aynı Wi‑Fi ağında olmalı). Bilgisayardan girmek için TV'deki adresi açıp PIN'i yazın.
+3. Tarayıcıda dosya yöneticisi açılır: TV'ye dosya yükleyin, TV'den indirin, klasör oluşturun, yeniden adlandırın, taşıyın ve silin.
+
+### Özellikler
+- 🔐 **PIN koruması:** PIN olmadan kimse bağlanamaz. Art arda 5 yanlış denemede giriş 1 dakika kilitlenir.
+- 🗂 **TV'de dosya gezgini:** Kumandayla gezin, USB belleğe geçin, telefonlara açılacak klasörü seçin (varsayılan: Download).
+- ✂️ **Dosya işlemleri:** Yeni klasör, yeniden adlandırma, kopyalama, taşıma ve toplu silme. Web arayüzünde de taşıma var.
+- 🗑 **Çöp kutusu:** Silinenler 30 gün saklanır, geri yüklenebilir, sonra otomatik temizlenir.
+- 📲 **TV'den telefona QR:** TV'deki bir dosyanın QR'ını okutun, dosya telefona insin.
+- 🕘 **Aktarım geçmişi** ve gelen dosya bildirimi.
+- 🌍 **14 dil:** Türkçe, English, Español, Português, Français, Deutsch, Italiano, Русский, العربية, हिन्दी, Bahasa Indonesia, 日本語, 한국어, 中文.
+- 🔄 **Uygulama içi güncelleme:** *Hakkında* penceresinden.
+- Android 5.0 (API 21) ve üstü; ilk nesil Fire TV dahil. Tüm trafik yerel ağda kalır, internete hiçbir şey gönderilmez.
+
+### Kurulum
+Kaynak koddan derlemeye gerek yok, hazır APK'yı kurun:
+
+- **Downloader uygulamasıyla (Fire TV / Android TV):** Downloader kodu **`6665613`**
+- **Doğrudan bağlantı** (her sürümde aynı dosya adı, bu bağlantı hep en yeni sürümü verir):
+  ```
+  https://github.com/ozdek/dayi-file-manager-releases/releases/latest/download/dayi-file-manager.apk
+  ```
+- **adb ile:**
+  ```bash
+  adb install -r dayi-file-manager.apk
+  ```
+
+TV'de "bilinmeyen kaynaklardan uygulama yükle" iznini etkinleştirmeniz gerekir. Kurulumdan sonraki güncellemeleri uygulama kendisi indirip kurar (SHA-256 doğrulaması yapılır).
+
+### Tüm dosyalara erişim
+Varsayılan olarak uygulama yalnızca kendi klasörünü paylaşır. Telefonda diğer dosyaları görmek için TV'de **Tüm dosyalara erişime izin ver** düğmesine basın. Bazı TV yazılımlarında bu ekran yoktur; o zaman bilgisayardan:
+
+```bash
+adb shell appops set com.dayi.filemanager MANAGE_EXTERNAL_STORAGE allow
+```
+
+### Sorun giderme
+- **"Ağ bağlantısı yok" görüyorum:** TV'nin Wi‑Fi veya Ethernet'e bağlı olduğundan emin olun. Standart dışı yerel IP adresleri 0.4.1 sürümünden beri desteklenir; uygulamayı güncelleyin.
+- **QR'ı okutunca açılmıyor:** Telefon ve TV aynı ağda mı? Bazı ağlar cihazları birbirinden yalıtır (istemci yalıtımı); bu ayar kapatılmalıdır.
+- **Klasörleri görüyorum ama dosyaları göremiyorum:** Tüm dosyalara erişim izni verilmemiştir (yukarıya bakın).
+
+---
+
+## English
+
+### How it works
+1. Open **Dayi File Manager** on the TV. It shows a QR code and a 6-digit **PIN**.
+2. Scan the QR code with your phone camera (same Wi‑Fi network). On a computer, open the address shown on the TV and type the PIN.
+3. A file manager opens in the browser: upload to the TV, download from it, create folders, rename, move and delete.
+
+### Features
+- 🔐 **PIN protection:** nobody can connect without the PIN; five wrong tries lock logins for a minute.
+- 🗂 **On-TV file browser:** D-pad friendly, USB drives, choose the folder shared with phones (default: Download).
+- ✂️ **File operations:** new folder, rename, copy, move and multi-select delete; moving also works in the web UI.
+- 🗑 **Trash:** deleted items are kept for 30 days, can be restored, then removed automatically.
+- 📲 **Send to phone:** scan a QR on the TV to download one TV file on your phone.
+- 🕘 **Transfer history** and a notification for incoming files.
+- 🌍 **14 languages**, in-app updates (*About* dialog).
+- Android 5.0 (API 21) and newer, including first-generation Fire TV. Everything stays on your local network.
+
+### Install
+Download the ready-made APK: Downloader code **`6665613`**, or the link below (always the newest version), or `adb install -r dayi-file-manager.apk`:
+
+```
+https://github.com/ozdek/dayi-file-manager-releases/releases/latest/download/dayi-file-manager.apk
+```
+
+Enable "install unknown apps" on the TV. Later updates are downloaded and installed by the app itself after verifying the published SHA-256.
+
+---
+
+Written by **ozdek** · Telegram: [t.me/firetvturk](https://t.me/firetvturk)
+
+This repository only hosts the compiled releases of Dayi File Manager. / Bu depo yalnızca Dayi File Manager'ın derlenmiş sürümlerini barındırır.
