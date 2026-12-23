@@ -26,6 +26,7 @@
 - 🗂 **TV'de dosya gezgini:** Kumandayla gezin, USB belleğe geçin, telefonlara açılacak klasörü seçin (varsayılan: Download).
 - ✂️ **Dosya işlemleri:** Yeni klasör, yeniden adlandırma, kopyalama, taşıma ve toplu silme. Web arayüzünde de taşıma var.
 - 🗑 **Çöp kutusu:** Silinenler 30 gün saklanır, geri yüklenebilir, sonra otomatik temizlenir.
+- 📥 **Kod veya bağlantıyla indirme:** Downloader kodunu ya da web adresini yazın, dosya TV'ye insin. APK'lar oradan kurulabilir. Kodu telefondan da gönderebilirsiniz.
 - 📲 **TV'den telefona QR:** TV'deki bir dosyanın QR'ını okutun, dosya telefona insin.
 - 🕘 **Aktarım geçmişi** ve gelen dosya bildirimi.
 - 🌍 **14 dil:** Türkçe, English, Español, Português, Français, Deutsch, Italiano, Русский, العربية, हिन्दी, Bahasa Indonesia, 日本語, 한국어, 中文.
@@ -73,6 +74,7 @@ adb shell appops set com.dayi.filemanager MANAGE_EXTERNAL_STORAGE allow
 - 🗂 **On-TV file browser:** D-pad friendly, USB drives, choose the folder shared with phones (default: Download).
 - ✂️ **File operations:** new folder, rename, copy, move and multi-select delete; moving also works in the web UI.
 - 🗑 **Trash:** deleted items are kept for 30 days, can be restored, then removed automatically.
+- 📥 **Download by code or link:** enter a Downloader code or a web address and the file is saved on the TV; APKs can be installed from there. You can also send the code from your phone.
 - 📲 **Send to phone:** scan a QR on the TV to download one TV file on your phone.
 - 🕘 **Transfer history** and a notification for incoming files.
 - 🌍 **14 languages**, in-app updates (*About* dialog).
