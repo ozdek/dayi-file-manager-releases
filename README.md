@@ -26,12 +26,13 @@
 - 🗂 **TV'de dosya gezgini:** Kumandayla gezin, USB belleğe geçin, telefonlara açılacak klasörü seçin (varsayılan: Download).
 - ✂️ **Dosya işlemleri:** Yeni klasör, yeniden adlandırma, kopyalama, taşıma ve toplu silme. Web arayüzünde de taşıma var.
 - 🗑 **Çöp kutusu:** Silinenler 30 gün saklanır, geri yüklenebilir, sonra otomatik temizlenir.
-- 📥 **Kod veya bağlantıyla indirme:** Downloader kodunu ya da web adresini yazın, dosya TV'ye insin. APK'lar oradan kurulabilir. Kodu telefondan da gönderebilirsiniz.
+- 📥 **Kod veya bağlantıyla indirme:** Downloader kodunu (sadece rakam girilen ayrı kutuya) ya da web adresini yazın, dosya TV'ye insin. APK'lar oradan kurulabilir. Kodu telefondan da gönderebilirsiniz.
+- 🖱 **Kumandayla imleç:** Açılan web sayfasında yön tuşları imleci gezdirir, OK tıklar; reklam onayı gibi pencereleri böyle geçebilirsiniz.
 - 📲 **TV'den telefona QR:** TV'deki bir dosyanın QR'ını okutun, dosya telefona insin.
 - 🕘 **Aktarım geçmişi** ve gelen dosya bildirimi.
 - 🌍 **14 dil:** Türkçe, English, Español, Português, Français, Deutsch, Italiano, Русский, العربية, हिन्दी, Bahasa Indonesia, 日本語, 한국어, 中文.
 - 🔄 **Uygulama içi güncelleme:** *Hakkında* penceresinden.
-- Android 5.0 (API 21) ve üstü; ilk nesil Fire TV dahil. Tüm trafik yerel ağda kalır, internete hiçbir şey gönderilmez.
+- Android 5.0 (API 21) ve üstü; ilk nesil Fire TV dahil. Telefon ile TV arasındaki aktarımlar yerel ağda kalır; internete yalnızca güncelleme denetimi ve sizin başlattığınız indirmeler için bağlanılır.
 
 ### Kurulum
 Kaynak koddan derlemeye gerek yok, hazır APK'yı kurun:
@@ -58,6 +59,7 @@ adb shell appops set com.dayi.filemanager MANAGE_EXTERNAL_STORAGE allow
 ### Sorun giderme
 - **"Ağ bağlantısı yok" görüyorum:** TV'nin Wi‑Fi veya Ethernet'e bağlı olduğundan emin olun. Standart dışı yerel IP adresleri 0.4.1 sürümünden beri desteklenir; uygulamayı güncelleyin.
 - **QR'ı okutunca açılmıyor:** Telefon ve TV aynı ağda mı? Bazı ağlar cihazları birbirinden yalıtır (istemci yalıtımı); bu ayar kapatılmalıdır.
+- **İndirme sayfasındaki düğmeye basamıyorum:** 0.6.1 veya üstüne güncelleyin; imleci yön tuşlarıyla düğmenin üstüne getirip OK'e basın.
 - **Klasörleri görüyorum ama dosyaları göremiyorum:** Tüm dosyalara erişim izni verilmemiştir (yukarıya bakın).
 
 ---
@@ -74,11 +76,12 @@ adb shell appops set com.dayi.filemanager MANAGE_EXTERNAL_STORAGE allow
 - 🗂 **On-TV file browser:** D-pad friendly, USB drives, choose the folder shared with phones (default: Download).
 - ✂️ **File operations:** new folder, rename, copy, move and multi-select delete; moving also works in the web UI.
 - 🗑 **Trash:** deleted items are kept for 30 days, can be restored, then removed automatically.
-- 📥 **Download by code or link:** enter a Downloader code or a web address and the file is saved on the TV; APKs can be installed from there. You can also send the code from your phone.
+- 📥 **Download by code or link:** enter a Downloader code (in its own digits-only field) or a web address and the file is saved on the TV; APKs can be installed from there. You can also send the code from your phone.
+- 🖱 **Remote-controlled pointer:** on web pages the arrow keys move a pointer and OK clicks, so consent pop-ups can be answered with the remote.
 - 📲 **Send to phone:** scan a QR on the TV to download one TV file on your phone.
 - 🕘 **Transfer history** and a notification for incoming files.
 - 🌍 **14 languages**, in-app updates (*About* dialog).
-- Android 5.0 (API 21) and newer, including first-generation Fire TV. Everything stays on your local network.
+- Android 5.0 (API 21) and newer, including first-generation Fire TV. Transfers between phone and TV stay on your local network; the app only goes online for update checks and downloads you start.
 
 ### Install
 Download the ready-made APK: Downloader code **`6665613`**, or the link below (always the newest version), or `adb install -r dayi-file-manager.apk`:
