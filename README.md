@@ -28,6 +28,7 @@
 - 🗑 **Çöp kutusu:** Silinenler 30 gün saklanır, geri yüklenebilir, sonra otomatik temizlenir.
 - 📥 **Kod veya bağlantıyla indirme:** Downloader kodunu (sadece rakam girilen ayrı kutuya) ya da web adresini yazın, dosya TV'ye insin. APK'lar oradan kurulabilir. Kodu telefondan da gönderebilirsiniz.
 - 🖱 **Kumandayla imleç:** Açılan web sayfasında yön tuşları imleci gezdirir, OK tıklar; reklam onayı gibi pencereleri böyle geçebilirsiniz.
+- 🛠 **ADB ile kurma:** APK'ları TV'nin kendi ADB servisiyle kurun; Android bu yolla kurulan uygulamalarda erişilebilirlik gibi ayarları genellikle kısıtlamaz. Port değiştirilebilir (varsayılan 5555).
 - 📲 **TV'den telefona QR:** TV'deki bir dosyanın QR'ını okutun, dosya telefona insin.
 - 🕘 **Aktarım geçmişi** ve gelen dosya bildirimi.
 - 🌍 **14 dil:** Türkçe, English, Español, Português, Français, Deutsch, Italiano, Русский, العربية, हिन्दी, Bahasa Indonesia, 日本語, 한국어, 中文.
@@ -56,6 +57,16 @@ Varsayılan olarak uygulama yalnızca kendi klasörünü paylaşır. Telefonda d
 adb shell appops set com.dayi.filemanager MANAGE_EXTERNAL_STORAGE allow
 ```
 
+### ADB ile kurma
+Bazı uygulamaları normal yolla kurunca Android erişilebilirlik gibi ayarları kısıtlar. Böyle uygulamalar için:
+
+1. TV'nin **Geliştirici seçenekleri**'nden USB veya ağ üzerinden hata ayıklamayı açın.
+2. Uygulama daha önce normal yolla kurulduysa önce kaldırın (ayarları da silinir).
+3. APK'yı indirince ya da dosya menüsünden **ADB ile kur**'u seçin; TV izin sorarsa kabul edin.
+4. İşiniz bitince hata ayıklamayı yeniden kapatın.
+
+Yalnızca güvendiğiniz uygulamaları böyle kurun. Yeni Fire TV sürümleri bu yöntemi engeller; yalnızca eşleştirme kodlu kablosuz hata ayıklama sunan TV'ler henüz desteklenmez. Bu cihazlarda normal kurulumu kullanın.
+
 ### Sorun giderme
 - **"Ağ bağlantısı yok" görüyorum:** TV'nin Wi‑Fi veya Ethernet'e bağlı olduğundan emin olun. Standart dışı yerel IP adresleri 0.4.1 sürümünden beri desteklenir; uygulamayı güncelleyin.
 - **QR'ı okutunca açılmıyor:** Telefon ve TV aynı ağda mı? Bazı ağlar cihazları birbirinden yalıtır (istemci yalıtımı); bu ayar kapatılmalıdır.
@@ -78,6 +89,7 @@ adb shell appops set com.dayi.filemanager MANAGE_EXTERNAL_STORAGE allow
 - 🗑 **Trash:** deleted items are kept for 30 days, can be restored, then removed automatically.
 - 📥 **Download by code or link:** enter a Downloader code (in its own digits-only field) or a web address and the file is saved on the TV; APKs can be installed from there. You can also send the code from your phone.
 - 🖱 **Remote-controlled pointer:** on web pages the arrow keys move a pointer and OK clicks, so consent pop-ups can be answered with the remote.
+- 🛠 **Install with ADB:** install APKs through the TV's own ADB service (port 5555 by default, changeable); Android usually does not restrict settings such as accessibility for apps installed this way. Turn on USB or network debugging first, turn it off afterwards, and only use it for apps you trust. Newer Fire TV versions block this, and pairing-code wireless debugging is not supported yet.
 - 📲 **Send to phone:** scan a QR on the TV to download one TV file on your phone.
 - 🕘 **Transfer history** and a notification for incoming files.
 - 🌍 **14 languages**, in-app updates (*About* dialog).
