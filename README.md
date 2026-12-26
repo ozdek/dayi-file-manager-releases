@@ -23,8 +23,9 @@
 
 ### Özellikler
 - 🔐 **PIN koruması:** PIN olmadan kimse bağlanamaz. Art arda 5 yanlış denemede giriş 1 dakika kilitlenir.
-- 🗂 **TV'de dosya gezgini:** Kumandayla gezin, USB belleğe geçin, telefonlara açılacak klasörü seçin (varsayılan: Download).
-- ✂️ **Dosya işlemleri:** Yeni klasör, yeniden adlandırma, kopyalama, taşıma ve toplu silme. Web arayüzünde de taşıma var.
+- 🗂 **TV'de dosya gezgini:** Yan panelden Download, dahili depolama, USB bellek ve çöp kutusu arasında geçin. Dosyalar tür ikonu, boyut ve tarihle listelenir; ada, tarihe veya boyuta göre sıralanır. Telefonlara açılacak klasörü de buradan seçersiniz (varsayılan: Download).
+- 📱 **Telefon ve bilgisayar sayfası:** Sıralama, boş alan, dosya dosya yükleme yüzdesi, telefonun ayarına uyan açık ve koyu tema. **Seç** ile birden fazla dosyayı topluca taşıyın veya silin.
+- ✂️ **Dosya işlemleri:** Yeni klasör, yeniden adlandırma, kopyalama, taşıma ve toplu silme.
 - 🗑 **Çöp kutusu:** Silinenler 30 gün saklanır, geri yüklenebilir, sonra otomatik temizlenir.
 - 📥 **Kod veya bağlantıyla indirme:** Downloader kodunu (sadece rakam girilen ayrı kutuya) ya da web adresini yazın, dosya TV'ye insin. APK'lar oradan kurulabilir. Kodu telefondan da gönderebilirsiniz.
 - 🖱 **Kumandayla imleç:** Açılan web sayfasında yön tuşları imleci gezdirir, OK tıklar; reklam onayı gibi pencereleri böyle geçebilirsiniz.
@@ -71,6 +72,7 @@ Yalnızca güvendiğiniz uygulamaları böyle kurun. Yeni Fire TV sürümleri bu
 - **"Ağ bağlantısı yok" görüyorum:** TV'nin Wi‑Fi veya Ethernet'e bağlı olduğundan emin olun. Standart dışı yerel IP adresleri 0.4.1 sürümünden beri desteklenir; uygulamayı güncelleyin.
 - **QR'ı okutunca açılmıyor:** Telefon ve TV aynı ağda mı? Bazı ağlar cihazları birbirinden yalıtır (istemci yalıtımı); bu ayar kapatılmalıdır.
 - **İndirme sayfasındaki düğmeye basamıyorum:** 0.6.1 veya üstüne güncelleyin; imleci yön tuşlarıyla düğmenin üstüne getirip OK'e basın.
+- **Tarayıcıda sayfa eski haliyle açılıyor:** Uygulamayı güncelledikten sonra sayfayı yenileyin.
 - **Klasörleri görüyorum ama dosyaları göremiyorum:** Tüm dosyalara erişim izni verilmemiştir (yukarıya bakın).
 
 ---
@@ -84,8 +86,9 @@ Yalnızca güvendiğiniz uygulamaları böyle kurun. Yeni Fire TV sürümleri bu
 
 ### Features
 - 🔐 **PIN protection:** nobody can connect without the PIN; five wrong tries lock logins for a minute.
-- 🗂 **On-TV file browser:** D-pad friendly, USB drives, choose the folder shared with phones (default: Download).
-- ✂️ **File operations:** new folder, rename, copy, move and multi-select delete; moving also works in the web UI.
+- 🗂 **On-TV file browser:** a side panel switches between Download, internal storage, USB drives and the trash. Files show a type icon, size and date, and sort by name, date or size. You also choose the folder shared with phones here (default: Download).
+- 📱 **Phone and PC page:** sorting, free space, per-file upload progress, and a light or dark theme that follows your phone. **Select** moves or deletes several files at once.
+- ✂️ **File operations:** new folder, rename, copy, move and multi-select delete.
 - 🗑 **Trash:** deleted items are kept for 30 days, can be restored, then removed automatically.
 - 📥 **Download by code or link:** enter a Downloader code (in its own digits-only field) or a web address and the file is saved on the TV; APKs can be installed from there. You can also send the code from your phone.
 - 🖱 **Remote-controlled pointer:** on web pages the arrow keys move a pointer and OK clicks, so consent pop-ups can be answered with the remote.
