@@ -29,6 +29,7 @@
 - 🗑 **Çöp kutusu:** Silinenler 30 gün saklanır, geri yüklenebilir, sonra otomatik temizlenir.
 - 📥 **Kod veya bağlantıyla indirme:** Downloader kodunu (sadece rakam girilen ayrı kutuya) ya da web adresini yazın, dosya TV'ye insin. APK'lar oradan kurulabilir. Kodu telefondan da gönderebilirsiniz.
 - 🖱 **Kumandayla imleç:** Açılan web sayfasında yön tuşları imleci gezdirir, OK tıklar; reklam onayı gibi pencereleri böyle geçebilirsiniz.
+- 🧹 **Önbelleği temizle:** Ana ekrandaki depolama panelinden tüm uygulamaların önbelleğini temizleyin; oturumlar, ayarlar ve dosyalar silinmez. Tam temizlik için ADB gerekir (aşağıya bakın).
 - 🛠 **ADB ile kurma:** APK'ları TV'nin kendi ADB servisiyle kurun; Android bu yolla kurulan uygulamalarda erişilebilirlik gibi ayarları genellikle kısıtlamaz. Port değiştirilebilir (varsayılan 5555).
 - 📲 **TV'den telefona QR:** TV'deki bir dosyanın QR'ını okutun, dosya telefona insin.
 - 🕘 **Aktarım geçmişi** ve gelen dosya bildirimi.
@@ -68,6 +69,15 @@ Bazı uygulamaları normal yolla kurunca Android erişilebilirlik gibi ayarları
 
 Yalnızca güvendiğiniz uygulamaları böyle kurun. Yeni Fire TV sürümleri bu yöntemi engeller; yalnızca eşleştirme kodlu kablosuz hata ayıklama sunan TV'ler henüz desteklenmez. Bu cihazlarda normal kurulumu kullanın.
 
+### Önbellek temizleme
+- **ADB açıkken:** tüm önbellekler temizlenir. TV izin sorarsa kabul edin.
+- **ADB kapalıyken:** Android 8 ve üstünde neyin silineceğine Android karar verir; az yer açılabilir ya da hiç açılmayabilir. Daha eski sürümlerde **Uygulama ayarlarını aç** ile tek tek temizlersiniz.
+- **Tabletlerde** hata ayıklama ayarı çoğu zaman yalnızca USB bağlantısını açar. Uygulamanın kullandığı portu açmak için cihazı bilgisayara bağlayıp aşağıdaki komutu çalıştırın (cihaz yeniden başlayınca tekrarlanmalıdır):
+  ```bash
+  adb tcpip 5555
+  ```
+- Bazı yeni Fire OS sürümleri bu bağlantıyı engeller.
+
 ### Sorun giderme
 - **"Ağ bağlantısı yok" görüyorum:** TV'nin Wi‑Fi veya Ethernet'e bağlı olduğundan emin olun. Standart dışı yerel IP adresleri 0.4.1 sürümünden beri desteklenir; uygulamayı güncelleyin.
 - **QR'ı okutunca açılmıyor:** Telefon ve TV aynı ağda mı? Bazı ağlar cihazları birbirinden yalıtır (istemci yalıtımı); bu ayar kapatılmalıdır.
@@ -92,6 +102,7 @@ Yalnızca güvendiğiniz uygulamaları böyle kurun. Yeni Fire TV sürümleri bu
 - 🗑 **Trash:** deleted items are kept for 30 days, can be restored, then removed automatically.
 - 📥 **Download by code or link:** enter a Downloader code (in its own digits-only field) or a web address and the file is saved on the TV; APKs can be installed from there. You can also send the code from your phone.
 - 🖱 **Remote-controlled pointer:** on web pages the arrow keys move a pointer and OK clicks, so consent pop-ups can be answered with the remote.
+- 🧹 **Clear cache:** clears the cached files of all apps from the storage panel on the main screen; sign-ins, settings and files are kept. With ADB it clears everything. Without ADB, Android 8+ decides what to delete (possibly little or nothing) and older versions only open the app settings. On tablets the debugging switch often enables USB only: run `adb tcpip 5555` from a computer, again after each reboot. Some newer Fire OS versions block this.
 - 🛠 **Install with ADB:** install APKs through the TV's own ADB service (port 5555 by default, changeable); Android usually does not restrict settings such as accessibility for apps installed this way. Turn on USB or network debugging first, turn it off afterwards, and only use it for apps you trust. Newer Fire TV versions block this, and pairing-code wireless debugging is not supported yet.
 - 📲 **Send to phone:** scan a QR on the TV to download one TV file on your phone.
 - 🕘 **Transfer history** and a notification for incoming files.
