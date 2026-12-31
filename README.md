@@ -5,6 +5,8 @@
 <p align="center">
   <a href="https://github.com/ozdek/dayi-file-manager-releases/releases/latest/download/dayi-file-manager.apk"><b>⬇ APK indir / Download APK</b></a>
   · <a href="https://github.com/ozdek/dayi-file-manager-releases/releases/latest">Sürüm notları / Release notes</a>
+  · <a href="https://ozdek.github.io/dayi-file-manager-releases/tr/">Web sitesi</a>
+  · <a href="https://ozdek.github.io/dayi-file-manager-releases/">Website</a>
   · <a href="https://t.me/firetvturk">Telegram</a>
 </p>
 
@@ -36,6 +38,20 @@
 - 🌍 **14 dil:** Türkçe, English, Español, Português, Français, Deutsch, Italiano, Русский, العربية, हिन्दी, Bahasa Indonesia, 日本語, 한국어, 中文.
 - 🔄 **Uygulama içi güncelleme:** *Hakkında* penceresinden.
 - Android 5.0 (API 21) ve üstü; ilk nesil Fire TV dahil. Telefon ile TV arasındaki aktarımlar yerel ağda kalır; internete yalnızca güncelleme denetimi ve sizin başlattığınız indirmeler için bağlanılır.
+
+### Telefondan TV kontrolü
+Aynı APK'yı telefonunuza da kurun. TV ayarlarında ADB hata ayıklama açık olmalıdır.
+- 🎮 Kumanda, dokunmatik yüzey, oyun kolu, sesle ve yazıyla giriş
+- 📦 Uygulamaları yönetme, kurma, yedekleme; gereksizleri kapatma
+- 📊 TV bilgisi, performans grafikleri, ADB terminali
+- 📺 Ekran görüntüsü, ekran yansıtma ve kayıt
+
+<p>
+  <img src="docs/screenshots/tr/control-remote.png" alt="Uzaktan kumanda" width="180">
+  <img src="docs/screenshots/tr/control-apps.png" alt="Uygulama listesi" width="180">
+  <img src="docs/screenshots/tr/control-info.png" alt="TV bilgisi" width="180">
+  <img src="docs/screenshots/tr/control-tools.png" alt="Araçlar" width="180">
+</p>
 
 ### Kurulum
 Kaynak koddan derlemeye gerek yok, hazır APK'yı kurun:
@@ -108,6 +124,20 @@ Yalnızca güvendiğiniz uygulamaları böyle kurun. Yeni Fire TV sürümleri bu
 - 🕘 **Transfer history** and a notification for incoming files.
 - 🌍 **14 languages**, in-app updates (*About* dialog).
 - Android 5.0 (API 21) and newer, including first-generation Fire TV. Transfers between phone and TV stay on your local network; the app only goes online for update checks and downloads you start.
+
+### Control the TV from your phone
+Install the same APK on your phone. ADB debugging must be turned on in the TV settings.
+- 🎮 Remote, touchpad, gamepad, voice and text typing
+- 📦 Manage, install and back up apps; disable bloatware
+- 📊 TV info, performance charts, ADB terminal
+- 📺 Screenshots, screen mirroring and recording
+
+<p>
+  <img src="docs/screenshots/en/control-remote.png" alt="Remote control" width="180">
+  <img src="docs/screenshots/en/control-apps.png" alt="App list" width="180">
+  <img src="docs/screenshots/en/control-info.png" alt="TV info" width="180">
+  <img src="docs/screenshots/en/control-tools.png" alt="Tools" width="180">
+</p>
 
 ### Install
 Download the ready-made APK: Downloader code **`6665613`**, or the link below (always the newest version), or `adb install -r dayi-file-manager.apk`:
