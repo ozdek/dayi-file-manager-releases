@@ -10,13 +10,21 @@
   · <a href="https://t.me/firetvturk">Telegram</a>
 </p>
 
-**Android TV ve Amazon Fire TV için kablosuz, iki yönlü dosya yöneticisi.** Telefona uygulama kurmanız gerekmez: TV'deki QR kodu okutun, dosyalar tarayıcıdan akar.
+**Android TV ve Amazon Fire TV için kablosuz, iki yönlü dosya yöneticisi.** Telefona uygulama kurmanız gerekmez: TV'deki QR kodu okutun, dosyalar tarayıcıdan akar. İsterseniz aynı APK'yı telefona kurup TV'yi telefondan da yönetebilirsiniz.
 
-**Wireless, two-way file manager for Android TV and Amazon Fire TV.** No app on your phone: scan the QR code on the TV and manage files in the browser.
+**Wireless, two-way file manager for Android TV and Amazon Fire TV.** No app on your phone: scan the QR code on the TV and manage files in the browser. Install the same APK on the phone to control the TV as well.
 
 ---
 
 ## Türkçe
+
+<p>
+  <img src="docs/screenshots/tr/tv-main.png" alt="QR kod ve PIN ile TV ana ekranı" width="400">
+  <img src="docs/screenshots/tr/tv-browser.png" alt="TV'deki dosya gezgini" width="400">
+</p>
+<p>
+  <img src="docs/screenshots/tr/web.png" alt="Telefon tarayıcısında dosya yöneticisi" width="180">
+</p>
 
 ### Nasıl kullanılır
 1. TV'de **Dayi File Manager**'ı açın, ekranda QR kod ve 6 haneli **PIN** görünür.
@@ -104,6 +112,14 @@ Yalnızca güvendiğiniz uygulamaları böyle kurun. Yeni Fire TV sürümleri bu
 ---
 
 ## English
+
+<p>
+  <img src="docs/screenshots/en/tv-main.png" alt="TV main screen with QR code and PIN" width="400">
+  <img src="docs/screenshots/en/tv-browser.png" alt="File browser on the TV" width="400">
+</p>
+<p>
+  <img src="docs/screenshots/en/web.png" alt="File manager in the phone browser" width="180">
+</p>
 
 ### How it works
 1. Open **Dayi File Manager** on the TV. It shows a QR code and a 6-digit **PIN**.
